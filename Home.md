@@ -1,4 +1,4 @@
-![](https://github.com/GravelOne/Blockchain-Library/blob/master/%E9%A0%85%E7%9B%AE%E8%A9%95%E6%B8%AC/WechatIMG241.jpeg)
+![](https://github.com/GravelOne/Blockchain-Library/blob/master/%E9%A0%85%E7%9B%AE%E8%A9%95%E6%B8%AC/WechatIMG241.png)
 # Gravel One 的来源
 Gravel 是碎石的意思，象征着构成人类社会活动的基石。
 
